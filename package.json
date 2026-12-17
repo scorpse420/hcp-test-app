@@ -1,0 +1,8 @@
+{
+  "name": "windows-sample-app",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --check index.js",
+    "start": "node index.js"
+  }
+}
